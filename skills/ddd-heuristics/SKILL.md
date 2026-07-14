@@ -25,7 +25,7 @@ description: >-
   → паттерн бизнес-логики                      → references/choosing-patterns.md  (дерево ниже)
   → архитектурный паттерн                      → references/choosing-patterns.md
   → стратегия тестирования                     → references/choosing-patterns.md
-  → надёжное взаимодействие (outbox/saga/...)  → навык ddd-tactical-design
+  → надёжное взаимодействие (outbox/saga/...)  → references/integration-styles-and-scale.md (выбор) + навык ddd-tactical-design (реализация)
 ```
 
 ## Дерево выбора паттерна бизнес-логики

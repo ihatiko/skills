@@ -118,7 +118,7 @@ fn to_local(ext: LegacyCustomerDto) -> Customer {
 
 - **Core как downstream** → **ACL** (защитить свою модель от чужой).
 - **Core как upstream** → **OHS** (+ Published Language; защитить потребителей от изменений реализации).
-- **Downstream = supporting/generic** → часто **Conformist** (принять чужую модель) или ACL.
+- **Downstream = supporting/generic** → **Conformist**, если чужая модель приемлема и стабильна (дёшево, без слоя перевода); **ACL**, если она плоха/нестабильна или искажает твою модель.
 - **Generic/supporting, дешевле продублировать** → **Separate Ways**.
 - **Часто меняющаяся общая модель (обычно core), команды не могут партнёрствовать** → **Shared Kernel**.
 - **Никогда:** Shared Kernel для дублирования core между разными командами; Separate Ways для core.
